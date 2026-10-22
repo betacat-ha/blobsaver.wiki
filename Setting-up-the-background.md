@@ -1,6 +1,6 @@
 1. Fill in all the required information for saving blobs.
 
-Optional(recommended): [Automatically upload saved blobs to the cloud](https://github.com/airsquared/blobsaver/wiki/Automatically-saving-blobs-to-the-cloud\(Dropbox,-Google-Drive,-iCloud\)).
+Optional(recommended): [Automatically upload saved blobs to the cloud](https://github.com/betacat-ha/blobsaver/wiki/Automatically-saving-blobs-to-the-cloud).
 
 2. Save it as a preset using the `Save` button.
 3. Click `Go` to test it to make sure it works.

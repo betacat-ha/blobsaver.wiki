@@ -15,10 +15,10 @@ If updating doesn't work, your distribution's libraries might be old and you wil
 
 You can also try running blobsaver with sudo/root privileges or adding a udev rule for libirecovery (see issue [#459](https://github.com/airsquared/blobsaver/issues/459) for more information).
 
-If you need to get your device out of recovery and the menu item in blobsaver (Help > Exit Recovery Mode...) isn't working you can try using [other tools](https://github.com/airsquared/blobsaver/wiki/Errors-reading-from-device#if-your-device-gets-stuck-in-recovery-mode).
+If you need to get your device out of recovery and the menu item in blobsaver (Help > Exit Recovery Mode...) isn't working you can try using [other tools](https://github.com/betacat-ha/blobsaver/wiki/Errors-reading-from-device#if-your-device-gets-stuck-in-recovery-mode).
 
 ## For ARM
-blobsaver can be installed from releases for Linux 64-bit x86 machines. If you're using a Raspberry Pi or any other architecture, you will need to compile blobsaver yourself. Build instructions are [here](https://github.com/airsquared/blobsaver/wiki/Building).
+blobsaver can be installed from releases for Linux 64-bit x86 machines. If you're using a Raspberry Pi or any other architecture, you will need to compile blobsaver yourself. Build instructions are [here](https://github.com/betacat-ha/blobsaver/wiki/Building).
 
 ## Auto-saving blobs in the background
 
